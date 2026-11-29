@@ -72,6 +72,28 @@ m = 13^27mod55 = 7
 O uso do RSA não seria adequado para criptografar mensagens grandes, pois além da operação por si só ser extremamente custosa, o RSA só consegue cifrar mensagens menores que N
 
 Assim, o uso e um encapsulamento é necessário, para que a mensagem seja criptografada com uma chave, e essa chave seja enviada por RSA, assim formando um sistema híbrido (criptografia da mensagem por um sistema simétrico, e criptografia da chave por um sistema assimétrico)
+
+## 3
+
+3.1
+
+Considerando novamente
+pk = <3, 55>
+sk = <27, 55
+
+e = 3
+d = 27
+
+H(m) = 8
+
+Sign(sk,m) = t = 8^27 mod 55 = 2
+
+Bob usaria:
+Ver(pk, t) ={
+    se t^3 = 8^27mod55, 1
+    C.c, 0
+}
+
 3.2
 
 Não, pois t = 9^27 mod 55 = 4
